@@ -1,3 +1,4 @@
 Bienvenue sur le projet DADTOO.
 
 Il fait suite au projet **DadOne** qui a permis de créer un outil puissant de domotique sur la base d'une architecture "Event & Periodic Web Server Update". Un dispositif à base de microcontrôleur interagit avec un serveur web en lui envoyant sur événement ou périodiquement des télémesures qu'il a compilé. Pour se faire, le microcontrôleur gère un réseau **XBee** allant jusqu'à 16 nœuds maximum. Chaque nœud XBee peut commander des charges 230VAC ou relever des températures ou autres paramètre électrique, contrôler une alarme locale au nœud, ou agir sur son environnement de façon numérique.
+Le contrôle et la supervision de la domotique est réalisée par un serveur Web qui met à jour son contenu avec les Télémesures reçues et qui permet l'envoi de télécommandes vers le module de domotique.
