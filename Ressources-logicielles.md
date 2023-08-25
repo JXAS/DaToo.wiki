@@ -3,4 +3,4 @@ Il y a une solution à tous vos projets.
 Ces librairies sont écrites en C++, ce qui les rends plus facile à porter alors que les module RCM Rabbit se développait avec un compilateur C-like dont la compatibilité n'était pas assurée avec le C pour certains points. Néanmoins, on avait un noyau temps-réel collaboratif facile à mettre en oeuvre alors qu'ici, ce n'est plus le cas. Mais on peut s'appuyer sur des librariries développées par des tiers.
 
 On dispose des librariries destinées au Arduino UNO et autres et,afin d'optimiser et de cibler certaines possibilités matérielle des Teensy, un ensemble de libraries spécifiques destinées à ce processeur ARM et optimisées pour lui.
-Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant l'installation d'un petit bout de logiciel, permet la programmation et le téléchargement du module Teensy.
+Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant l'installation d'un petit bout de logiciel, permet la programmation et le téléchargement du module Teensy. Et, en plus, cette EDI fonctionne sous Mac OS et Windows
