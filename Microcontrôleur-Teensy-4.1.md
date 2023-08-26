@@ -5,6 +5,6 @@ On utilise désormais un microcontrôleur Teensy 4.1, le plus puissant à ce jou
 
 ![Teensy 4.1](https://www.pjrc.com/store/teensy41_card11a_rev3.png)
 
-Il s'agit d'un microprocesseur ARM Cortex M7 32 bits muni de noubreux type d'entrées sorties numérique, analogique et bus en tous genres. Il est utilisable avec un EDI Arduino et cadencé de 600MHz (tel que) à 1GHz (avec radiateur de refroidissement).
+Il s'agit d'un microprocesseur ARM Cortex M7 32 bits muni de noubreux type d'entrées sorties numérique, analogique et bus en tous genres. Il est utilisable avec un EDI Arduino et cadencé de 600MHz (tel que) à 1GHz (avec radiateur de refroidissement sur le processeur).
 
 
