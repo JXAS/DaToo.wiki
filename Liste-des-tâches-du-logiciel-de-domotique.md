@@ -9,5 +9,5 @@
 1. Envoyer vers le serveur Web les datas sur événement ou périodiquement
 1. Mettre à jour les infos de l'écran LCD
 1. Gestion du codeur incrémental-switch pour se déplacer dans les menus
-1. Gestion de l'extinction de l'écran LCD en cas d'inactivité prolongée
+1. Gestion de l'extinction de l'écran LCD en cas d'inactivité prolongée ou sur demande
  
