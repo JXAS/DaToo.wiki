@@ -1,4 +1,4 @@
-1. Initialiser les interfaces physiques
+1. [Initialiser les interfaces physiques](http://192.168.1.43)
 1. Lire le numéro MAC et récupérer l'adresse IP dès que possible
 1. Récupérer le fichier XML sur le serveur JXAS
 1. Démarrer l'affichage LCD
