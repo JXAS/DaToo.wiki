@@ -18,6 +18,17 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 * Adafruit_ILI9341.h (gestion du processeur graphique)
 * Adafruit_GFX.h (Gestion des graphiques évolués)
 * URTouch.h (Gestion de l'écran tactile, à confirmer ou en trouver une autre)
+## Gestion carte SD
+* SPI.h
+* SD.h
+## Gestion Horloge Temps Réel embarquée
+* 
+* 
+## Gestion modules Xbee
+* XBee.h
+* SoftwareSerial.h
+
+
 
 
 
