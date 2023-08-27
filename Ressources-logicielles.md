@@ -22,16 +22,19 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 ## Gestion LCD-TFT
 ### Adafruit_ILI9341.h (gestion du processeur graphique)
 ### Adafruit_GFX.h (Gestion des graphiques évolués)
+* Affichage des cadres, menus, télémesures TR et autres (tbd)
 ### URTouch.h (Gestion de l'écran tactile, à confirmer ou en trouver une autre)
 ## Gestion carte SD
 ### SPI.h
 ### SD.h
+* Stockage des fichiers log locaux à des fins de debug
+* stockage du fichiers de configuration XML pour le cas de l'impossibilité de le downloader.
 ## Gestion Horloge Temps Réel embarquée
 ### TimeLib.h (pour Teensy 3 et plus)
 ## Gestion modules Xbee
 ### XBee.h
 * Envoi des commandes vers les Xbee
-* Réception des trames automatique dites "I/O"
+* Réception des trames automatique asynchrones dites "I/O"
 ### SoftwareSerial.h
 ## Gestion Encodeur Incrémental (déplacement dans les menus)
 ### QuadEncoder.h
