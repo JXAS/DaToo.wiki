@@ -13,4 +13,11 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 * SPI.h
 * NativeEthernet.h
 ## XML Parser
+* TinyXML (ou TiniXML-2)
+## Gestion LCD-TFT
+* Adafruit_ILI9341.h (gestion du processeur graphique)
+* Adafruit_GFX.h (Gestion des graphiques évolués)
+* URTouch.h (Gestion de l'écran tactile, à confirmer ou en trouver une autre)
+
+
 
