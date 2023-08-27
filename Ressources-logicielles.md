@@ -41,9 +41,13 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 * Gestion des menus dans l'écran LCD-TFT
 # Fonctions DadToo
 * Formatage des datas de télémesure
-* Interpréteur de commandes 
 * Parser des Télécommandes
 * Récupération conf binaire et décommutation de celle-ci (si XML trop lourd à parser en local)
+# Améliorations notoires
+* Sécurité des transmissions (HTTPS par exemple)=> nécessité  d'un certificat
+* Encryption du code embarqué
+* Assurance des redémarrage propres et non bloquant en cas de panne secteur
+* Détection permanente d'une possible coupure internet que quelque nature qu'elle soit. 
 
 
 
