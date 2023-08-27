@@ -39,7 +39,11 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 ## Gestion Encodeur Incrémental (déplacement dans les menus)
 ### QuadEncoder.h
 * Gestion des menus dans l'écran LCD-TFT
-
+# Fonctions DadToo
+* Formatage des datas de télémesure
+* Interpréteur de commandes 
+* Parser des Télécommandes
+* Récupération conf binaire et décommutation de celle-ci (si XML trop lourd à parser en local)
 
 
 
