@@ -12,22 +12,31 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 * Accepter une requête et répondre 200 par exemple si tout s'est bien passé
 * Détecter l'accès ou pas à internet (câble débranché ou accès interrompu à la connexion
 ## HTTP Client
-* SPI.h
-* NativeEthernet.h
+### SPI.h
+### NativeEthernet.h
 ## XML Parser
-* TinyXML (ou TiniXML-2)
+### TinyXML (ou TiniXML-2)
+* Parser le fichier de configuration sur le Serveur (JXAS Synology)
+* Remplir les structures de données relatives au modules Xbee
+* Récupérer les paramètres par défaut
 ## Gestion LCD-TFT
-* Adafruit_ILI9341.h (gestion du processeur graphique)
-* Adafruit_GFX.h (Gestion des graphiques évolués)
-* URTouch.h (Gestion de l'écran tactile, à confirmer ou en trouver une autre)
+### Adafruit_ILI9341.h (gestion du processeur graphique)
+### Adafruit_GFX.h (Gestion des graphiques évolués)
+### URTouch.h (Gestion de l'écran tactile, à confirmer ou en trouver une autre)
 ## Gestion carte SD
-* SPI.h
-* SD.h
+### SPI.h
+### SD.h
 ## Gestion Horloge Temps Réel embarquée
-* TimeLib.h
+### TimeLib.h (pour Teensy 3 et plus)
 ## Gestion modules Xbee
-* XBee.h
-* SoftwareSerial.h
+### XBee.h
+* Envoi des commandes vers les Xbee
+* Réception des trames automatique dites "I/O"
+### SoftwareSerial.h
+## Gestion Encodeur Incrémental (déplacement dans les menus)
+### QuadEncoder.h
+* Gestion des menus dans l'écran LCD-TFT
+
 
 
 
