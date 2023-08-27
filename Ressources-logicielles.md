@@ -14,6 +14,7 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 ## HTTP Client
 ### SPI.h
 ### NativeEthernet.h
+* Envoi de requêtes HTTP de type POST et retour des Télécommandes
 ## XML Parser
 ### TinyXML (ou TiniXML-2)
 * Parser le fichier de configuration sur le Serveur (JXAS Synology)
@@ -31,6 +32,7 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 * stockage du fichiers de configuration XML pour le cas de l'impossibilité de le downloader.
 ## Gestion Horloge Temps Réel embarquée
 ### TimeLib.h (pour Teensy 3 et plus)
+* Pour dater les logs ou déclencher des actions à heure fixe par exemple
 ## Gestion modules Xbee
 ### XBee.h
 * Envoi des commandes vers les Xbee
@@ -39,6 +41,9 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 ## Gestion Encodeur Incrémental (déplacement dans les menus)
 ### QuadEncoder.h
 * Gestion des menus dans l'écran LCD-TFT
+
+***
+
 # Fonctions DadToo
 * Formatage des datas de télémesure
 * Parser des Télécommandes
