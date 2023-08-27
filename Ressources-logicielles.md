@@ -16,7 +16,7 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 ### NativeEthernet.h
 * Envoi de requêtes HTTP de type POST et retour des Télécommandes
 ## XML Parser
-### TinyXML (ou TiniXML-2)
+### TinyXML (ou TiniXML-2) ou yxml.h plus récent semble-t-il.
 * Parser le fichier de configuration sur le Serveur (JXAS Synology)
 * Remplir les structures de données relatives au modules Xbee
 * Récupérer les paramètres par défaut
