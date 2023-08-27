@@ -7,10 +7,10 @@ On dispose des librariries destinées au Arduino UNO et autres et,afin d'optimis
 Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant l'installation d'un petit bout de logiciel, permet la programmation et le téléchargement du module Teensy. Et, en plus, cette EDI fonctionne sous Mac OS et Windows
 # Librariries nécessaires
 ## HTTP Server
-* SPI.h
-* NativeEthernet.h
-* > Accepter une requête et répondre 200 par exemple si tout s'est bien passé
-* > Détecter l'accès ou pas à internet (câble débranché ou accès interrompu à la connexion
+### SPI.h
+### NativeEthernet.h
+* Accepter une requête et répondre 200 par exemple si tout s'est bien passé
+* Détecter l'accès ou pas à internet (câble débranché ou accès interrompu à la connexion
 ## HTTP Client
 * SPI.h
 * NativeEthernet.h
