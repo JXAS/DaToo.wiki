@@ -53,7 +53,7 @@ Cest pour ça qu'on peut, pour commencer, utiliser l'EDI Arduino, qui, moyennant
 * Encryption du code embarqué
 * Assurance des redémarrage propres et non bloquant en cas de panne secteur
 * Garantir un fonctionnement autonome si isolé d'internet (Alarmes par exemple et pas de blocage style "Time-Out" sur les transmissions)
-* Détection permanente d'une possible coupure internet que quelque nature qu'elle soit.
+* Détection permanente d'une possible coupure internet de quelque nature qu'elle soit.
 * Maximiser la vitesse d'horloge processeur si nécessaire.
 
 
